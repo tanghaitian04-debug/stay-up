@@ -1,0 +1,15 @@
+export { Object3D } from "three/src/core/Object3D.js";
+export { PerspectiveCamera } from "three/src/cameras/PerspectiveCamera.js";
+export { Matrix3 } from "three/src/math/Matrix3.js";
+export { Matrix4 } from "three/src/math/Matrix4.js";
+export { Color } from "three/src/math/Color.js";
+export { Vector2 } from "three/src/math/Vector2.js";
+export { Vector3 } from "three/src/math/Vector3.js";
+export { Frustum } from "three/src/math/Frustum.js";
+export { Sphere } from "three/src/math/Sphere.js";
+export { BoxGeometry } from "three/src/geometries/BoxGeometry.js";
+export { SphereGeometry } from "three/src/geometries/SphereGeometry.js";
+export { CylinderGeometry } from "three/src/geometries/CylinderGeometry.js";
+export { TorusGeometry } from "three/src/geometries/TorusGeometry.js";
+export { LatheGeometry } from "three/src/geometries/LatheGeometry.js";
+export { PlaneGeometry } from "three/src/geometries/PlaneGeometry.js";

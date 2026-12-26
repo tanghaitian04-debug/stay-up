@@ -1,0 +1,7 @@
+PASS: 4 file(s), 0 warning(s)
+PASS: 4 file(s), 0 warning(s)
+output/STAY-UP-Web-v0.1.zip 45569 ['app.js', 'assets/train.svg', 'index.html', 'style.css']
+output/STAY-UP-XHS-v0.1.zip 45711 ['app.js', 'assets/train.svg', 'index.html', 'style.css']
+PASS: 4 file(s), 0 warning(s)
+xhs/ ES2017 classic, local paths, API scan PASS
+web/ ES2017 classic, local paths, API scan PASS

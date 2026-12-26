@@ -1,0 +1,16 @@
+[.WebGL-0x1d6c00409400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x1d6c00409400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x1d6c00409400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x1d6c00409400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+375 812 375 812 true { calls: 19, tris: 71738 }
+390 844 390 844 true { calls: 19, tris: 71738 }
+393 852 393 852 true { calls: 19, tris: 71738 }
+402 874 402 874 true { calls: 19, tris: 71738 }
+430 932 430 932 true { calls: 19, tris: 71738 }
+360 800 360 800 true { calls: 19, tris: 71738 }
+412 915 412 915 true { calls: 19, tris: 71738 }
+844 390 844 390 true { calls: 19, tris: 71738 }
+LOW { calls: 19, tris: 43808 }
+touch pause mute hidden OK
+{"out":[[-1,0,3],[1,2,5],[-1,0,3],[1,0,3],[-1,0,3],[1,0,3],[-1,0,3],[1,1,4],[-1,0,3],[1,0,3],[-1,0,3],[1,2,5],[-1,0,3],[1,2,5],[-1,0,3],[1,0,3],[-1,2,5],[1,0,3],[-1,4,7],[1,1,4]],"idle":6.883333333333314,"time":30,"stars":2,"saves":1,"left":0.821125301120412}
+restart OK

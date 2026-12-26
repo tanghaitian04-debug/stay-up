@@ -1,0 +1,76 @@
+web ready ms 3869
+本次事故报告 人形多米诺
+坚持时间
+1.28 秒
+撞倒乘客
+2 人
+掉落物品
+5 件
+洒出咖啡
+240 毫升
+虚拟损失
+¥ 154
+历史最佳
+1.28 秒
+{
+  errors: [],
+  requests: [
+    'http://127.0.0.1:3123/web/',
+    'http://127.0.0.1:3123/web/style.css',
+    'http://127.0.0.1:3123/web/assets/train.svg',
+    'http://127.0.0.1:3123/web/app.js',
+    'http://127.0.0.1:3123/web/assets/train.svg',
+    'http://127.0.0.1:3123/web/assets/train.svg'
+  ]
+}
+xhs ready ms 3501
+本次事故报告 人形多米诺
+坚持时间
+1.15 秒
+撞倒乘客
+2 人
+掉落物品
+5 件
+洒出咖啡
+240 毫升
+虚拟损失
+¥ 154
+历史最佳
+1.15 秒
+成绩仅本次有效
+{
+  errors: [],
+  requests: [
+    'http://127.0.0.1:3123/xhs/',
+    'http://127.0.0.1:3123/xhs/style.css',
+    'http://127.0.0.1:3123/xhs/assets/train.svg',
+    'http://127.0.0.1:3123/xhs/app.js',
+    'http://127.0.0.1:3123/xhs/assets/train.svg',
+    'http://127.0.0.1:3123/xhs/assets/train.svg'
+  ]
+}
+fallback ready ms 865
+本次事故报告 下盘不太稳
+坚持时间
+0.92 秒
+撞倒乘客
+0 人
+掉落物品
+3 件
+洒出咖啡
+240 毫升
+虚拟损失
+¥ 60
+历史最佳
+0.92 秒
+{
+  errors: [],
+  requests: [
+    'http://127.0.0.1:3123/web/',
+    'http://127.0.0.1:3123/web/style.css',
+    'http://127.0.0.1:3123/web/assets/train.svg',
+    'http://127.0.0.1:3123/web/app.js',
+    'http://127.0.0.1:3123/web/assets/train.svg',
+    'http://127.0.0.1:3123/web/assets/train.svg'
+  ]
+}

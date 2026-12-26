@@ -1,0 +1,24 @@
+{
+  "name": "stay-up",
+  "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node tests/physics.js && node tests/verify.js && node tests/smoke.js",
+    "build": "node build.mjs",
+    "lab": "node build.mjs --lab"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "three": "^0.147.0"
+  },
+  "devDependencies": {
+    "acorn": "^8.19.2"
+  }
+}

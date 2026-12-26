@@ -1,0 +1,9 @@
+node_modules/
+dist/
+checks/
+frames/
+output/
+.env
+.env.*
+*.log
+.DS_Store

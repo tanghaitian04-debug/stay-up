@@ -1,0 +1,51 @@
+[.WebGL-0x39c4001f2600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x39c4001f2600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x39c4001f2600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[.WebGL-0x39c4001f2600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+04-play [ 'play', 0.02908915655751293, 0, 0, 1 ]
+05-lean [ 'play', -0.420161095776147, 0, 0, 0.9747365045470745 ]
+06-spill [
+  'fall',
+  -0.6762123882156309,
+  1,
+  0.2333333333333333,
+  0.4135223035698371
+]
+07-chain [ 'fall', -0.6762123882156309, 2, 0.8000000000000008, 0 ]
+08-report [ 'result', -0.6762123882156309, 3, 2.1833333333333305, 0 ]
+{
+  g: {
+    seed: 19,
+    t: 30,
+    angle: -0.00006938115784180915,
+    v: -0.000008134932262441505,
+    input: 0.03009720723405175,
+    acc: 0,
+    jerk: 0,
+    com: -0.009535540556585098,
+    base: 0.16,
+    fatigue: 0.24999999999999648,
+    friction: 0.69,
+    cupWeight: 0.2774278216666581,
+    recovery: 0.03207517454721319,
+    risk: 0,
+    max: 0.35375894136386826,
+    saves: 1,
+    danger: false,
+    left: 0.821125301120412,
+    dropped: 0,
+    fallen: 0,
+    elapsed: 1.2833333333333337,
+    swing: 0.0008238648207797846,
+    sv: 0.0005470549606741728,
+    tip: false,
+    warn: '',
+    wave: -0.0004389742084550126,
+    last: '进站急刹',
+    splashed: true,
+    stars: 2
+  },
+  state: 'result',
+  perf: { calls: 19, tris: 71738 },
+  quality: 1
+}

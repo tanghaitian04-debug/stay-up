@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>千万别倒！</title>
+    <link rel="icon" href="./assets/train.svg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <main>
+      <div id="home">
+        <header>
+          <h1>千万<span>别倒</span>!</h1>
+          <strong
+            ><img src="./assets/train.svg" alt="" />第一关 · 地铁惊魂</strong
+          >
+        </header>
+        <footer>
+          <button class="cta" id="start" disabled>列车进站中…</button>
+          <div>
+            <b id="record">最佳成绩　—</b><button id="help">玩法说明</button>
+          </div>
+        </footer>
+      </div>
+      <div id="hud" hidden>
+        <button class="icon" id="pause" aria-label="暂停">Ⅱ</button>
+        <div id="clock">30.0</div>
+        <div id="warn"></div>
+        <div id="tip"></div>
+      </div>
+      <button class="icon" id="audio" aria-label="静音">
+        <svg
+          width="23"
+          height="23"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="white"
+          stroke-width="2.3"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M3 9H7L12 5V19L7 15H3Z" fill="white" />
+          <path id="waves" d="M16 9Q19 12 16 15M19 6Q25 12 19 18" />
+        </svg>
+      </button>
+      <div id="overlay" hidden>
+        <article>
+          <small>01　/　地铁惊魂</small>
+          <h2 id="title"></h2>
+          <section id="stats"></section>
+          <button class="cta" id="primary"></button
+          ><button id="back">返回首页</button>
+        </article>
+      </div>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
